@@ -26,9 +26,4 @@ The design follows 3rd Normal Form (3NF) to minimize redundancy and ensure data 
 * **Workflow Logic:** Implements status checks to manage the lifecycle of a borrow request.
 * **Optimized Lookups:** Includes `CREATE INDEX` statements on frequently queried columns like `owner_id` and `is_available` to improve query performance.
 
-## 🚀 How to Run
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Shounak-Ekbote/Minor-projects.git](https://github.com/Shounak-Ekbote/Minor-projects.git)
-   cd Minor-projects
